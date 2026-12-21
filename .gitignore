@@ -3,3 +3,18 @@
 __pycache__/
 *.pyc
 backups/
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Local databases & IDE/OS artifacts
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
